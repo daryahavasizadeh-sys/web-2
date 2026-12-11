@@ -1,0 +1,185 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.cover {
+  width: 80%;
+  height: 60vh;
+  border-radius: 90px;
+  justify-content: space-evenly;
+  gap: 8%;
+  display: flex;
+  position: relative;
+  top: 50px;
+  right: 10%;
+  align-items: center;
+  padding: 0px 20px;
+}
+
+.products {
+  width: 200px;
+  height: 200px;
+  border: 3px solid orchid;
+  border-radius: 5px;
+  position: relative;
+  overflow: hidden;
+}
+
+.yek {
+  position: relative;
+}
+
+.yek img {
+  width: 200px;
+  height: 200px;
+  border-radius: 5px;
+  transition: 1s;
+}
+
+.item {
+  position: absolute;
+  top: 300px;
+  text-align: center;
+  transition: 1s;
+}
+
+.item {
+  overflow: hidden;
+  display: -webkit-box;
+  box-orient: vertical;
+  -webkit-line-clamp: 6;
+  line-clamp: 6;
+  -webkit-box-orient: vertical;
+  font-size: 20px;
+  margin: 30px 0px;
+}
+
+.yek:hover img {
+  opacity: 0.5;
+  transition: 300ms;
+}
+
+.yek:hover .item {
+  position: absolute;
+  top: 0px;
+  transition: 300ms;
+}
+
+.product-yek {
+  border: 2px solid darkblue;
+  width: 80px;
+  height: 80px;
+  position: absolute;
+  top: 116px;
+  right: calc(50% - 80px / 2);
+}
+
+.product-do {
+  border: 2px solid darkblue;
+  width: 40px;
+  height: 40px;
+  position: absolute;
+  top: 40px;
+  right: calc(50% - 40px / 2);
+}
+
+.product-chahar {
+  border: 2px solid darkblue;
+  width: 100px;
+  height: 80px;
+  position: absolute;
+  top: calc(50% - 80px / 2);
+  right: calc(50% - 100px / 2);
+}
+
+.art {
+  width: 200px;
+  height: 200px;
+  border-radius: 5px;
+}
+
+.product-first {
+  width: 100px;
+  height: 100px;
+  background-color: maroon;
+  position: absolute;
+  left: 200px;
+  bottom: 200px;
+  border-radius: 4px;
+  transition: 1s;
+}
+
+.art:hover .product-first {
+  position: absolute;
+  bottom: 100px;
+  left: 100px;
+  border-radius: 0;
+  transition: 600ms;
+}
+
+.product-second {
+  width: 100px;
+  height: 100px;
+  background-color: cornflowerblue;
+  border-radius: 4px;
+  position: absolute;
+  bottom: 200px;
+  right: 200px;
+  transition: 1s;
+}
+
+.art:hover .product-second {
+  position: absolute;
+  right: 100px;
+  bottom: 100px;
+  border-radius: 0;
+  transition: 600ms;
+}
+
+.product-third {
+  width: 100px;
+  height: 100px;
+  background-color: aqua;
+  border-radius: 4px;
+  position: absolute;
+  top: 200px;
+  left: 200px;
+  transition: 1s;
+}
+
+.art:hover .product-third {
+  position: absolute;
+  left: 100px;
+  top: 100px;
+  border-radius: 0;
+  transition: 900ms;
+}
+
+.product-fourth {
+  width: 100px;
+  height: 100px;
+  background-color: deeppink;
+  border-radius: 4px;
+  position: absolute;
+  top: 200px;
+  right: 200px;
+  transition: 1s;
+}
+
+.art:hover .product-fourth {
+  position: absolute;
+  right: 100px;
+  top: 100px;
+  border-radius: 0;
+  transition: 1000ms;
+}
+
+.cover .products:nth-of-type(3):hover {
+  border-radius: 50%;
+  transition: 300ms;
+}
+
+.cover .products:nth-of-type(3) {
+  transition: 1s;
+}
