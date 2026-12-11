@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+@font-face {
+  font-family: yekan;
+  src: url(../font/Digikala-Regular.eot);
+  src: url(../font/Digikala-Regular.ttf);
+  src: url(../font/Digikala-Regular.woff);
+  src: url(../font/Digikala-Regular.woff2);
+  font-weight: normal;
+  font-style: normal;
+}
+body {
+  min-height: 100vh;
+}
+.aval {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.login {
+  top: calc(50% - 30% / 2);
+  right: calc(50% - 30% / 2);
+  width: 30%;
+  height: 30%;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 32px;
+}
+.login-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.login-header img {
+  width: 40%;
+  height: 40%;
+  margin-left: 8rem;
+  object-fit: cover;
+}
+.back {
+  color: black;
+  font-size: 25px;
+  font-family: yekan;
+  text-decoration: none;
+}
+.icon {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 20%;
+  max-height: 20%;
+  object-fit: cover;
+}
+.login-content {
+  margin-top: 65px;
+}
+.login-content h3 {
+  font-size: 16px;
+  margin-bottom: 22px;
+  font-family: yekan;
+}
+.login-content p {
+  font-size: 12px;
+  font-family: yekan;
+  color: #81858b;
+  margin-bottom: 22px;
+}
+.login-content input {
+  width: 94%;
+  height: 3rem;
+  border: 1px solid #c0c2c5;
+  border-radius: 8px;
+  outline: none;
+  padding: 0 12px;
+  font-family: yekan;
+  text-align: right;
+  font-size: 12px;
+}
+.login-content input:focus {
+  border-color: #19bfd3;
+}
+.login-content button {
+  width: 100%;
+  height: 48px;
+  background-color: #ef4056;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  margin-top: 15px;
+  font-family: yekan;
+  font-size: 14px;
+  cursor: pointer;
+}
+.rules {
+  margin-right: 5px;
+  font-size: 14px;
+  color: #81858b;
+  font-family: yekan;
+  margin-top: 18px;
+  white-space: nowrap;
+}
+.rules a {
+  color: #008eb2;
+  text-decoration: none;
+}
+.login-submit {
+  display: block;
+  width: 100%;
+  height: 48px;
+  background-color: #ef4056;
+  color: white;
+  border-radius: 8px;
+  margin-top: 15px;
+  font-family: yekan;
+  text-align: center;
+  line-height: 48px;
+  text-decoration: none;
+  font-size: 14px;
+}
